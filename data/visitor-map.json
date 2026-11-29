@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-11-26T05:02:05Z",
-  "totalVisitors": 184,
+  "updatedAt": "2026-11-29T00:37:08Z",
+  "totalVisitors": 186,
   "countries": [
     {
       "code": "US",
       "name": "United States",
       "latitude": 36.0,
       "longitude": -97.0,
-      "visitors": 131,
-      "lastVisit": "November 25, 2026"
+      "visitors": 132,
+      "lastVisit": "November 29, 2026"
     },
     {
       "code": "CN",
       "name": "China",
       "latitude": 32.0,
       "longitude": 105.0,
-      "visitors": 33,
-      "lastVisit": "November 25, 2026"
+      "visitors": 34,
+      "lastVisit": "November 28, 2026"
     },
     {
       "code": "JP",
