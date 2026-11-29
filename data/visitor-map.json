@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T00:37:08Z",
-  "totalVisitors": 186,
+  "updatedAt": "2026-11-29T17:49:34Z",
+  "totalVisitors": 187,
   "countries": [
     {
       "code": "US",
@@ -23,8 +23,8 @@
       "name": "Japan",
       "latitude": 36.0,
       "longitude": 138.0,
-      "visitors": 5,
-      "lastVisit": "November 25, 2026"
+      "visitors": 6,
+      "lastVisit": "November 29, 2026"
     },
     {
       "code": "CA",
