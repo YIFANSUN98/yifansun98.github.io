@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-30T08:22:05Z",
-  "totalVisitors": 188,
+  "updatedAt": "2026-12-01T11:48:03Z",
+  "totalVisitors": 190,
   "countries": [
     {
       "code": "US",
       "name": "United States",
       "latitude": 36.0,
       "longitude": -97.0,
-      "visitors": 133,
+      "visitors": 134,
       "lastVisit": "November 30, 2026"
     },
     {
@@ -33,6 +33,14 @@
       "longitude": -102.0,
       "visitors": 2,
       "lastVisit": "October 19, 2026"
+    },
+    {
+      "code": "IL",
+      "name": "Israel",
+      "latitude": 32.0,
+      "longitude": 35.0,
+      "visitors": 2,
+      "lastVisit": "December 1, 2026"
     },
     {
       "code": "SE",
@@ -81,14 +89,6 @@
       "longitude": 77.0,
       "visitors": 1,
       "lastVisit": "September 21, 2026"
-    },
-    {
-      "code": "IL",
-      "name": "Israel",
-      "latitude": 32.0,
-      "longitude": 35.0,
-      "visitors": 1,
-      "lastVisit": "September 6, 2026"
     },
     {
       "code": "PK",
