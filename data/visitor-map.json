@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-06T00:01:45Z",
-  "totalVisitors": 198,
+  "updatedAt": "2026-12-07T08:07:10Z",
+  "totalVisitors": 201,
   "countries": [
     {
       "code": "US",
       "name": "United States",
       "latitude": 36.0,
       "longitude": -97.0,
-      "visitors": 137,
-      "lastVisit": "December 1, 2026"
+      "visitors": 139,
+      "lastVisit": "December 7, 2026"
     },
     {
       "code": "CN",
@@ -41,6 +41,14 @@
       "longitude": 35.0,
       "visitors": 2,
       "lastVisit": "December 1, 2026"
+    },
+    {
+      "code": "KR",
+      "name": "South Korea",
+      "latitude": 37.0,
+      "longitude": 127.3,
+      "visitors": 2,
+      "lastVisit": "December 7, 2026"
     },
     {
       "code": "SE",
@@ -105,14 +113,6 @@
       "longitude": 21.0,
       "visitors": 1,
       "lastVisit": "September 8, 2026"
-    },
-    {
-      "code": "KR",
-      "name": "South Korea",
-      "latitude": 37.0,
-      "longitude": 127.3,
-      "visitors": 1,
-      "lastVisit": "November 1, 2026"
     },
     {
       "code": "CH",
