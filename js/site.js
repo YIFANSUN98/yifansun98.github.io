@@ -4,6 +4,8 @@
   document.documentElement.classList.add('js');
 
   const publicationYears = {
+    virgo: '2026',
+    share: '2026',
     stoppability: '2026',
     lambda_reachability: '2026',
     spark: '2025',

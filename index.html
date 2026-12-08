@@ -121,6 +121,79 @@
 
       <table class="publication-list" width="100%" align="center" border="0" cellspacing="0" cellpadding="15">
 
+  <!-- VIRGO -->
+  <tr>
+    <td width="40%" valign="top" align="center">
+      <a href="https://virgo-humanoid.github.io/">
+          <img src="images/virgo/virgo.webp" alt="VIRGO humanoid robot carrying a box" width="960" height="540" loading="lazy" decoding="async">
+      </a>
+    </td>
+    <td width="60%" valign="top">
+      <p><a href="https://virgo-humanoid.github.io/" id="VIRGO">
+      <heading>VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction</heading></a><br>
+      Jinxian Zhou, Lin Wu, Xiangyu Huang, <b>Yifan Sun</b>, Siyuan Li, Peiqi Yu, Ziyu Xu, Changliu Liu<br>
+      arXiv preprint, 2026<br>
+      </p>
+
+      <div class="paper" id="virgo">
+      <a href="https://virgo-humanoid.github.io/">project</a> |
+      <a href="https://virgo-humanoid.github.io/#film">video</a> |
+      <a href="javascript:toggleblock('virgo_abs')">abstract</a> |
+      <a shape="rect" href="javascript:togglebib('virgo')" class="togglebib">bibtex</a> |
+      <a href="https://arxiv.org/abs/2611.35328">arXiv</a>
+
+      <p align="justify"> <i id="virgo_abs">A key open challenge in humanoid robotics is learning a single policy that autonomously performs diverse whole-body interactions using onboard perception. Existing motion trackers often lack visual feedback, whereas perceptive policies typically specialize in individual task families. Contact-rich robot data remains costly to collect. We introduce VIRGO, a visual sim-to-real framework that learns diverse interactions from human demonstrations without teleoperated robot training data. Our approach trains state-based Reinforcement Learning (RL) experts on retargeted motion-capture (MoCap) trajectories and distills them into one reference-conditioned visuomotor diffusion policy through mixed Behavior Cloning (BC) and online DAgger. The resulting policy follows MoCap or video-derived references, using egocentric visual feedback to maintain the intended interaction in a closed loop. Experiments span moving-object interaction, climbing, and sitting, with a mean trajectory completion ratio of 0.828 on held-out object-interaction references, outperforming the evaluated deployable baselines. The same frozen policy transfers zero-shot to a Unitree G1 across human references and scene variations, without task-specific fine-tuning.</i></p>
+
+      <pre xml:space="preserve">
+        @misc{zhou2026virgovisuomotorgeneralistwholebody,
+          title={VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction},
+          author={Jinxian Zhou and Lin Wu and Xiangyu Huang and Yifan Sun and Siyuan Li and Peiqi Yu and Ziyu Xu and Changliu Liu},
+          year={2026},
+          eprint={2611.35328},
+          archivePrefix={arXiv},
+          primaryClass={cs.RO},
+          url={https://arxiv.org/abs/2611.35328}
+        }
+      </pre>
+      </div>
+    </td>
+  </tr>
+
+  <!-- SHARE -->
+  <tr>
+    <td width="40%" valign="top" align="center">
+      <a href="https://intelligent-control-lab.github.io/share/">
+          <img src="images/share/share.webp" alt="SHARE operator using Apple Vision Pro to guide a FANUC robot in an object-sorting task" width="960" height="540" loading="lazy" decoding="async">
+      </a>
+    </td>
+    <td width="60%" valign="top">
+      <p><a href="https://intelligent-control-lab.github.io/share/" id="SHARE">
+      <heading>SHARE: Command Responsibility and Execution Support in Human&ndash;Robot Co-Manipulation</heading></a><br>
+      Intelligent Control Lab, Carnegie Mellon University<br>
+      Manuscript, 2026<br>
+      </p>
+
+      <div class="paper" id="share">
+      <a href="https://intelligent-control-lab.github.io/share/">project</a> |
+      <a href="https://intelligent-control-lab.github.io/share/#film">video</a> |
+      <a href="javascript:toggleblock('share_abs')">abstract</a> |
+      <a shape="rect" href="javascript:togglebib('share')" class="togglebib">bibtex</a> |
+      <a href="https://intelligent-control-lab.github.io/share/assets/share-paper.pdf">paper</a>
+
+      <p align="justify"> <i id="share_abs">Human&ndash;robot manipulation interfaces support commands ranging from continuous motion guidance to task-level goals. These commands divide execution responsibilities differently, while their use also depends on the robot's manipulation skill and the information available to the human operators. We propose four autonomy levels based on human and robot responsibility for motion generation, skill grounding, and task planning. We implement these levels in SHARE, an augmented reality manipulation platform with grasp teaching and visual execution feedback. A user study involving 24 participants and 96 industrial sorting trials examined how users completed the task using the proposed autonomy levels. Analysis of recorded command sequences showed that workflows commonly combined L0 direct control with L3 task autonomy, illustrating how the proposed levels capture shifts in execution responsibility between human-guided motion and robot-planned execution within the same manipulation task. In interviews, participants considered grasp teaching more worthwhile when they expected to reuse the taught grasps for similar objects. They also reported that visual feedback helped them understand the robot's current and upcoming actions. Together, the proposed autonomy levels and SHARE provide a structured basis for describing and implementing manipulation interfaces that combine human guidance with robot autonomy.</i></p>
+
+      <pre xml:space="preserve">
+        @misc{share2026commandresponsibility,
+          title={Command Responsibility and Execution Support in Human--Robot Co-Manipulation},
+          year={2026},
+          howpublished={Project manuscript},
+          url={https://intelligent-control-lab.github.io/share/assets/share-paper.pdf}
+        }
+      </pre>
+      </div>
+    </td>
+  </tr>
+
   <!-- Safe-Stoppability -->
   <tr>
     <td width="40%" valign="top" align="center">
