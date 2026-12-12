@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T20:51:15Z",
-  "totalVisitors": 212,
+  "updatedAt": "2026-12-12T11:04:05Z",
+  "totalVisitors": 213,
   "countries": [
     {
       "code": "US",
@@ -15,8 +15,8 @@
       "name": "China",
       "latitude": 32.0,
       "longitude": 105.0,
-      "visitors": 39,
-      "lastVisit": "December 5, 2026"
+      "visitors": 40,
+      "lastVisit": "December 12, 2026"
     },
     {
       "code": "JP",
