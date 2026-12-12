@@ -23,7 +23,7 @@
     jpc: '2022'
   };
 
-  const cards = Array.from(document.querySelectorAll('.publication-list > tbody > tr'));
+  const cards = Array.from(document.querySelectorAll('.publication-list > tbody > tr:not([data-archived])'));
   const searchInput = document.getElementById('publication-search');
   const filterButtons = Array.from(document.querySelectorAll('.filter-button'));
   const countLabel = document.getElementById('publication-count');
