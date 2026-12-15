@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T07:51:45Z",
-  "totalVisitors": 217,
+  "updatedAt": "2026-12-15T05:04:34Z",
+  "totalVisitors": 218,
   "countries": [
     {
       "code": "US",
@@ -57,6 +57,14 @@
       "longitude": 15.0,
       "visitors": 2,
       "lastVisit": "September 25, 2026"
+    },
+    {
+      "code": "BD",
+      "name": "Bangladesh",
+      "latitude": 24.0,
+      "longitude": 90.0,
+      "visitors": 1,
+      "lastVisit": "December 14, 2026"
     },
     {
       "code": "BE",
