@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-15T05:04:34Z",
-  "totalVisitors": 218,
+  "updatedAt": "2026-12-16T01:10:00Z",
+  "totalVisitors": 221,
   "countries": [
     {
       "code": "US",
       "name": "United States",
       "latitude": 36.0,
       "longitude": -97.0,
-      "visitors": 153,
-      "lastVisit": "December 14, 2026"
+      "visitors": 155,
+      "lastVisit": "December 15, 2026"
     },
     {
       "code": "CN",
@@ -23,8 +23,8 @@
       "name": "Japan",
       "latitude": 36.0,
       "longitude": 138.0,
-      "visitors": 7,
-      "lastVisit": "December 11, 2026"
+      "visitors": 8,
+      "lastVisit": "December 15, 2026"
     },
     {
       "code": "CA",
