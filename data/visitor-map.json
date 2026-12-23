@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T02:18:16Z",
-  "totalVisitors": 227,
+  "updatedAt": "2026-12-23T17:15:29Z",
+  "totalVisitors": 228,
   "countries": [
     {
       "code": "US",
@@ -121,6 +121,14 @@
       "longitude": 21.0,
       "visitors": 1,
       "lastVisit": "September 8, 2026"
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "latitude": 1.22,
+      "longitude": 103.48,
+      "visitors": 1,
+      "lastVisit": "December 23, 2026"
     },
     {
       "code": "CH",
