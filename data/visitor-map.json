@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-21T18:55:45Z",
-  "totalVisitors": 226,
+  "updatedAt": "2026-12-23T02:18:16Z",
+  "totalVisitors": 227,
   "countries": [
     {
       "code": "US",
       "name": "United States",
       "latitude": 36.0,
       "longitude": -97.0,
-      "visitors": 159,
-      "lastVisit": "December 21, 2026"
+      "visitors": 160,
+      "lastVisit": "December 23, 2026"
     },
     {
       "code": "CN",
