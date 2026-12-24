@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T17:15:29Z",
-  "totalVisitors": 228,
+  "updatedAt": "2026-12-24T10:19:55Z",
+  "totalVisitors": 229,
   "countries": [
     {
       "code": "US",
@@ -27,6 +27,14 @@
       "lastVisit": "December 15, 2026"
     },
     {
+      "code": "KR",
+      "name": "South Korea",
+      "latitude": 37.0,
+      "longitude": 127.3,
+      "visitors": 3,
+      "lastVisit": "December 24, 2026"
+    },
+    {
       "code": "CA",
       "name": "Canada",
       "latitude": 51.0,
@@ -41,14 +49,6 @@
       "longitude": 35.0,
       "visitors": 2,
       "lastVisit": "December 1, 2026"
-    },
-    {
-      "code": "KR",
-      "name": "South Korea",
-      "latitude": 37.0,
-      "longitude": 127.3,
-      "visitors": 2,
-      "lastVisit": "December 7, 2026"
     },
     {
       "code": "SE",
