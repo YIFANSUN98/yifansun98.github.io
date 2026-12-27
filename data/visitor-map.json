@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T10:29:22Z",
-  "totalVisitors": 231,
+  "updatedAt": "2026-12-27T14:34:09Z",
+  "totalVisitors": 232,
   "countries": [
     {
       "code": "US",
@@ -31,8 +31,8 @@
       "name": "South Korea",
       "latitude": 37.0,
       "longitude": 127.3,
-      "visitors": 3,
-      "lastVisit": "December 24, 2026"
+      "visitors": 4,
+      "lastVisit": "December 27, 2026"
     },
     {
       "code": "CA",
