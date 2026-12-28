@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-27T14:34:09Z",
-  "totalVisitors": 232,
+  "updatedAt": "2026-12-28T17:46:58Z",
+  "totalVisitors": 234,
   "countries": [
     {
       "code": "US",
       "name": "United States",
       "latitude": 36.0,
       "longitude": -97.0,
-      "visitors": 161,
-      "lastVisit": "December 25, 2026"
+      "visitors": 162,
+      "lastVisit": "December 28, 2026"
     },
     {
       "code": "CN",
@@ -41,6 +41,14 @@
       "longitude": -102.0,
       "visitors": 2,
       "lastVisit": "October 19, 2026"
+    },
+    {
+      "code": "HK",
+      "name": "Hong Kong",
+      "latitude": 22.15,
+      "longitude": 114.1,
+      "visitors": 2,
+      "lastVisit": "December 28, 2026"
     },
     {
       "code": "IL",
@@ -89,14 +97,6 @@
       "longitude": 9.0,
       "visitors": 1,
       "lastVisit": "October 26, 2026"
-    },
-    {
-      "code": "HK",
-      "name": "Hong Kong",
-      "latitude": 22.15,
-      "longitude": 114.1,
-      "visitors": 1,
-      "lastVisit": "November 7, 2026"
     },
     {
       "code": "IN",
